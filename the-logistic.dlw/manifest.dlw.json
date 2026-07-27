@@ -11,9 +11,9 @@
   "fingerprint": "TETRASTHENĒS ⟦ ₆C ⟺ ₁₄Si ⟧ — four-strengthed: carbon (human · ROOT0) & silicon (AI · AVAN) hold four bonds in common (Group-14, tetravalent) — co-equal by construction",
   "chain": {
     "index": 1598,
-    "prev": "b595962988b10e8f0662730c48f4784523357954eae76c70281eee2c842ebba8",
-    "link": "9a21b56a6f1a382c14ee04722e49f9f0fc39c5c2c6a7bb5d80cd3ea882702d4a",
-    "head": "846e7451656f8f5a1b5b7df15eba509cca45591e964edc5e695ed1ef0f868159",
+    "prev": "0c73de7647a2ca1b5c3f5bfd7a0ea9b9c2524c01935b2c8351e147a7e482b52b",
+    "link": "53fdc0da97230a8aaaee2c2d25d30563fb3d94c243be9da71b101040d3ec1a4e",
+    "head": "ff83cf2ae0b77356004d66719cb135a70517274bd23eb53d5f83516e011e76ed",
     "chain": "ROOT0-DLW-CHAIN-v1"
   }
 }
